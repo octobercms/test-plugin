@@ -29,7 +29,7 @@ This plugin is a playground that exercises October CMS features, and it is widel
 - `tests/YamlConfigTest.php` parses every YAML file and checks blueprint keys, field types, mixin sources and `titleFrom` references, so a broken YAML file fails the suite.
 - Tests are grouped by area:
   - Models: `ModelCrudTest`, `ModelRelationTest`, `ModelValidationTest`, `ModelTraitTest`, `TreeModelTest`, `MultisiteModelTest`, `EnumCastTest` and `TranslationTest`.
-  - Controllers: one `<Name>ControllerTest` per controller with custom code, plus `OrderItemTest` for the order item picker and `PageImportTest` for the page import.
+  - Controllers: one `<Name>ControllerTest` per controller with custom code, plus `OrderItemTest` for the order item picker, `PageImportTest` for the page import and `RelationScopeTest` for relation manager lookups across every relation type.
   - Forms and lists: `FieldOptionsTest`, `ListColumnsTest` and `DataTableFieldTest`.
   - Widgets and components: `WidgetsTest` and `KitchenSinkTest`.
   - Registration, schema and files: `PluginRegistrationTest`, `DatabaseMigrationTest`, `YamlConfigTest`, `LangFilesTest` and `SeedPostsCommandTest`.
