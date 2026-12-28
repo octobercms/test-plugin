@@ -110,4 +110,4 @@ php artisan tailor:migrate
 
 ## Documentation Coupling
 
-The October CMS documentation prints some files from this plugin. These are listed in [CLAUDE.md](CLAUDE.md), and the documentation should be updated in the same change when they move or change.
+The October CMS documentation prints some files from this plugin. These are listed in [AGENTS.md](AGENTS.md), and the documentation should be updated in the same change when they move or change.
